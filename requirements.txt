@@ -1,0 +1,4 @@
+viktor==14.26.0
+requests
+pandas
+openpyxl

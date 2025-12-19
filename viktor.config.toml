@@ -1,0 +1,12 @@
+# For all available configuration settings, please go to:
+#   https://docs.viktor.ai/docs/create-apps/references/viktor-config-toml
+
+app_type = 'simple'
+# assets_path = 'assets'
+
+python_version = '3.11'  # '3.9' | '3.10' | '3.11' | '3.12' | '3.13'
+# welcome_text = 'welcome.md'
+registered_name = "sharepoint-app"
+oauth2_integrations = [
+  "microsoft-entra"
+]
